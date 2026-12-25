@@ -1,0 +1,7 @@
+n5_no_indep3 OK: no independent 3 set
+n6_no_indep4 OK: no independent 4 set
+n9_no_indep4 OK: no independent 4 set
+negative control f(x,y)=x: rejected
+negative control missing pair: rejected
+negative control claimed t=2: rejected
+ALL CHECKS PASS

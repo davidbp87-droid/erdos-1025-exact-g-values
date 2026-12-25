@@ -1,0 +1,7 @@
+1025sym n=8 no-indep-3 status=2 time=0.0 msg=The problem is infeasible. (HiGHS Status 8: model_status is Infeasible
+1025sym n=9 no-indep-3 status=2 time=0.0 msg=The problem is infeasible. (HiGHS Status 8: model_status is Infeasible
+1025sym n=10 no-indep-3 status=2 time=0.0 msg=The problem is infeasible. (HiGHS Status 8: model_status is Infeasible
+1025sym n=13 no-indep-4 status=2 time=2.4 msg=The problem is infeasible. (HiGHS Status 8: model_status is Infeasible
+1025sym n=14 no-indep-4 status=2 time=0.9 msg=The problem is infeasible. (HiGHS Status 8: model_status is Infeasible
+1025sym n=15 no-indep-4 status=2 time=1.2 msg=The problem is infeasible. (HiGHS Status 8: model_status is Infeasible
+1025sym n=16 no-indep-4 status=2 time=1.9 msg=The problem is infeasible. (HiGHS Status 8: model_status is Infeasible

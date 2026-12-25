@@ -1,0 +1,4 @@
+1025sym n=18 no-indep-4 status=2 time=8.4 msg=The problem is infeasible. (HiGHS Status 8: model_status is Infeasible
+1025sym n=20 no-indep-4 status=2 time=18.2 msg=The problem is infeasible. (HiGHS Status 8: model_status is Infeasible
+1025sym n=24 no-indep-4 status=2 time=38.8 msg=The problem is infeasible. (HiGHS Status 8: model_status is Infeasible
+1025sym n=30 no-indep-4 status=1 time=90.1 msg=Time limit reached. (HiGHS Status 13: model_status is Time limit reach
