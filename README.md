@@ -29,6 +29,13 @@ for every t-set; symmetry break f({0,1})=2.
 ## Verification and caveat
 
 `python3 verify.py` (stdlib) verifies witnesses directly, plus negative
-controls. **Infeasibility claims (g(6)>=3, g(13)>=4) are solver-trusted**
-(HiGHS reports, no proof certificate). Witness upper bounds are
+controls. DRAT status (2026-12-25): g(6)>=3 now has a DRAT certificate
+(`proofs/n6_t2.cnf/.drat`, drat-trim `s VERIFIED`). For g(13)>=4 the
+CNF is shipped (`proofs/n13_t3.cnf`, 858 variables, 5084 clauses,
+symmetry unit f({0,1})=2; `make_cnf.py` regenerates both), but a DRAT
+proof was **not** obtained in the timebox: CaDiCaL 3.1.1 ran about
+4.5 CPU-minutes producing a 681 MB partial proof with no verdict, and
+was stopped. So g(13)>=4 remains solver-trusted (HiGHS ILP, 2.4 s in
+`sym1025b.log`); the LP relaxation of the encoding is feasible, so no
+simple Farkas certificate exists for it. Witness upper bounds are
 unconditional. See ADVERSARIAL.md.
