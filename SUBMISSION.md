@@ -31,9 +31,13 @@ for every t-set; symmetry break f({0,1})=2.
 ## Verification and caveat
 
 `python3 verify.py` (stdlib) verifies witnesses directly, plus negative
-controls. **Infeasibility claims (g(6)>=3, g(13)>=4) are solver-trusted**
-(HiGHS reports, no proof certificate). Witness upper bounds are
-unconditional. See ADVERSARIAL.md.
+controls. g(6)>=3 is DRAT-certified (`proofs/n6_t2.cnf/.drat`).
+**g(13)>=4 remains solver-trusted** (HiGHS ILP): DRAT attempts
+(CaDiCaL 2026-12-25 and 2026-12-26, Kissat 2026-12-26) and a
+branch-and-bound + Farkas certificate attempt (19,800 nodes explored
+in 5,169 s, tree not closed; `certify1025.py`/`check1025.py`,
+`logs/certify1025.log`) did not produce a certificate in the budgets
+tried. Witness upper bounds are unconditional. See ADVERSARIAL.md.
 
 
 ## Authorship and disclosure

@@ -33,9 +33,19 @@ controls. DRAT status (2026-12-25): g(6)>=3 now has a DRAT certificate
 (`proofs/n6_t2.cnf/.drat`, drat-trim `s VERIFIED`). For g(13)>=4 the
 CNF is shipped (`proofs/n13_t3.cnf`, 858 variables, 5084 clauses,
 symmetry unit f({0,1})=2; `make_cnf.py` regenerates both), but a DRAT
-proof was **not** obtained in the timebox: CaDiCaL 3.1.1 ran about
-4.5 CPU-minutes producing a 681 MB partial proof with no verdict, and
-was stopped. So g(13)>=4 remains solver-trusted (HiGHS ILP, 2.4 s in
+proof was **not** obtained: CaDiCaL 3.1.1 ran about 4.5 CPU-minutes
+producing a 681 MB partial proof with no verdict (2026-12-25), and
+further attempts on 2026-12-26 (all `nice -n 10`, heavily shared
+machine) also gave no verdict — Kissat 4.0.4 (via PySAT) 600 s
+wall-clock and CaDiCaL 3.0.0 with proof logging 1200 s wall-clock
+(~112 s CPU).  A branch-and-bound + Farkas certificate was also
+attempted (`certify1025.py` generates, `check1025.py` replays in
+exact rational arithmetic; leaf Farkas certificates verified with
+margin ~1 and negative controls rejected, see
+`logs/check1025_negative_controls.log`), but the tree did not close
+in the budget: 19,800 nodes / 9,896 leaves explored in 5,169 s
+before stopping (`logs/certify1025.log`), with paths to depth 80.
+So g(13)>=4 remains solver-trusted (HiGHS ILP, 2.4 s in
 `sym1025b.log`); the LP relaxation of the encoding is feasible, so no
 simple Farkas certificate exists for it. Witness upper bounds are
 unconditional. See ADVERSARIAL.md.

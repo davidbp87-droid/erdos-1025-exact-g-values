@@ -1,0 +1,3 @@
+leaf Farkas support 394 margin 0.9999999999950676
+negative control (leaf Farkas at root) rejected: Farkas check failed: S=50.999999999990926 resid=5.011213666250569e-12
+negative control (tampered multiplier) rejected: Farkas check failed: S=-8.999999999998456 resid=87.99999999998943
